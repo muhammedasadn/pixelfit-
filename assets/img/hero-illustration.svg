@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 210" width="280" height="210" fill="none" role="img" aria-label="Illustration of resizing a photo and signature privately">
+  <!-- Decorative sparkle left -->
+  <path d="M28 54L32 42L36 54L48 58L36 62L32 74L28 62L16 58L28 54Z" fill="#ffcf48" stroke="#191720" stroke-width="2.4" stroke-linejoin="round" />
+  <!-- Decorative sparkle right -->
+  <path d="M242 40L245.5 29L249 40L260 43.5L249 47L245.5 58L242 47L231 43.5L242 40Z" fill="#ffcf48" stroke="#191720" stroke-width="2.4" stroke-linejoin="round" />
+  <!-- Little action burst lines -->
+  <path d="M252 92L264 87" stroke="#191720" stroke-width="2.8" stroke-linecap="round" />
+  <path d="M255 108L269 108" stroke="#191720" stroke-width="2.8" stroke-linecap="round" />
+  <path d="M250 124L262 130" stroke="#191720" stroke-width="2.8" stroke-linecap="round" />
+
+  <!-- Small dimension bars on left (nod to resizing bars) -->
+  <rect x="20" y="120" width="6" height="22" rx="3" fill="#693be5" />
+  <rect x="31" y="106" width="6" height="44" rx="3" fill="#693be5" />
+  <rect x="42" y="114" width="6" height="32" rx="3" fill="#693be5" />
+
+  <!-- Back stacked signature card (tilted yellow) -->
+  <g transform="rotate(8 192 128)">
+    <rect x="136" y="74" width="110" height="122" rx="14" fill="#ffcf48" stroke="#191720" stroke-width="3" />
+    <!-- Signature squiggle -->
+    <path d="M154 146C162 130 168 154 176 138C184 122 188 152 199 139C206 130 214 144 226 137" stroke="#191720" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+    <line x1="154" y1="164" x2="226" y2="164" stroke="#191720" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="4 5" />
+    <!-- Small card pill label -->
+    <rect x="154" y="92" width="52" height="14" rx="7" fill="#ffffff" stroke="#191720" stroke-width="2.2" />
+  </g>
+
+  <!-- Hard shadow behind front photo frame -->
+  <rect x="75" y="48" width="128" height="156" rx="16" fill="#191720" />
+
+  <!-- Main front photo card (white with bold ink stroke) -->
+  <rect x="69" y="42" width="128" height="156" rx="16" fill="#ffffff" stroke="#191720" stroke-width="3" />
+
+  <!-- Inner portrait sky/violet picture window -->
+  <rect x="81" y="55" width="104" height="104" rx="10" fill="#693be5" stroke="#191720" stroke-width="2.6" />
+  <!-- Sun inside picture -->
+  <circle cx="160" cy="78" r="11" fill="#ffcf48" stroke="#191720" stroke-width="2.4" />
+  <!-- Smiling friendly geometric mountains inside picture -->
+  <path d="M82 146L114 108L139 137L155 120L184 152V158C184 158.5 183.5 159 183 159H83C82.4 159 82 158.5 82 158V146Z" fill="#ffcf48" stroke="#191720" stroke-width="2.6" stroke-linejoin="round" />
+  <path d="M82 158L114 108L142 159H82V158Z" fill="#ffffff" stroke="#191720" stroke-width="2.6" stroke-linejoin="round" />
+
+  <!-- Crop corner markers over the picture frame -->
+  <path d="M62 60V35H87" stroke="#191720" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M180 35H204V60" stroke="#191720" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- Bottom metadata bar inside photo card -->
+  <rect x="81" y="170" width="58" height="14" rx="7" fill="#f7f5ff" stroke="#191720" stroke-width="2.2" />
+  <rect x="89" y="175" width="42" height="4" rx="2" fill="#693be5" />
+
+  <!-- Emerald "Under limit" checkmark badge overlapping bottom-right -->
+  <circle cx="174" cy="177" r="15" fill="#17975b" stroke="#191720" stroke-width="2.6" />
+  <path d="M167.5 177.2L172 181.7L181 172.7" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- Small floating pixel dot accents -->
+  <circle cx="52" cy="84" r="4.5" fill="#17975b" stroke="#191720" stroke-width="2" />
+  <rect x="218" y="62" width="10" height="10" rx="2.5" transform="rotate(18 218 62)" fill="#693be5" stroke="#191720" stroke-width="2" />
+</svg>
