@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PixelFit — Fix your files in seconds. Privately.</title>
+  <meta name="description" content="PixelFit is a free, privacy-first toolbox of browser-based file tools. Resize photos, signatures, and ID uploads with zero uploads." />
+  <meta name="theme-color" content="#faf8f0" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="PixelFit — Fix your files in seconds. Privately." />
+  <meta property="og:description" content="Free, privacy-first browser file tools. Your files never leave your device." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="./assets/img/logo.svg" />
+
+  <link rel="icon" type="image/svg+xml" href="./assets/img/favicon.svg" />
+  <link rel="stylesheet" href="./assets/css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- Clean Minimal Header -->
+  <header class="site-header">
+    <a href="./index.html" class="brand" aria-label="PixelFit home">
+      <img class="brand-mark" src="./assets/img/logo.svg" alt="" width="40" height="40" decoding="async" />
+      <span class="brand-wordmark">PixelFit</span>
+    </a>
+
+    <nav class="header-nav" aria-label="Main navigation">
+      <a href="#tools" class="header-link header-link-hide-sm">Tools</a>
+      <a href="#privacy" class="header-link header-link-hide-sm">Privacy</a>
+      <button type="button" class="header-link" data-open-how>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="10" />
+          <path d="M9.09 9a3 3 0 015.83 1c0 2-3 3-3 3" />
+          <line x1="12" y1="17" x2="12.01" y2="17" />
+        </svg>
+        How it works
+      </button>
+    </nav>
+  </header>
+
+  <main id="main">
+    <div class="container-narrow">
+      <!-- Asymmetric Hero + Peeking Original SVG Illustration -->
+      <section class="hero-intro" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <h1 id="hero-title" class="hero-title">
+            Fix your files<br />
+            <span class="hero-accent">Privately.</span>
+          </h1>
+          <p class="hero-subtitle">
+            Resize photos, signatures, and ID uploads in seconds.
+            Everything runs in your browser — files never leave your device.
+          </p>
+        </div>
+
+        <img
+          class="hero-art"
+          src="./assets/img/hero-illustration.svg"
+          alt="Illustration of a framed photo and signature card being resized"
+          width="280"
+          height="210"
+          decoding="async"
+        />
+      </section>
+
+      <!-- Main Tabbed Neo-Brutalist Hero Card -->
+      <section id="tools" class="card" aria-label="PixelFit tools">
+        <div class="tab-bar" role="tablist" aria-label="Switch view">
+          <button
+            type="button"
+            id="tab-resizer"
+            class="tab-btn"
+            role="tab"
+            aria-selected="true"
+            aria-controls="panel-resizer"
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="3" />
+              <circle cx="8.5" cy="8.5" r="1.5" />
+              <path d="M21 15l-5-5L5 21" />
+            </svg>
+            Photo Resizer
+          </button>
+          <button
+            type="button"
+            id="tab-all-tools"
+            class="tab-btn"
+            role="tab"
+            aria-selected="false"
+            aria-controls="panel-all-tools"
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="3" width="7" height="7" rx="1.5" />
+              <rect x="14" y="3" width="7" height="7" rx="1.5" />
+              <rect x="3" y="14" width="7" height="7" rx="1.5" />
+              <rect x="14" y="14" width="7" height="7" rx="1.5" />
+            </svg>
+            All Tools
+          </button>
+        </div>
+
+        <!-- Tab 1: Photo Resizer Quick Launch -->
+        <div id="panel-resizer" class="card-body" role="tabpanel" aria-labelledby="tab-resizer">
+          <div class="home-quick-row">
+            <span class="home-section-label">Built-in presets ready to use</span>
+            <a href="./resize/index.html" class="btn btn-link">
+              Custom size →
+            </a>
+          </div>
+
+          <div class="preset-preview-box">
+            <div class="preset-preview-grid">
+              <span class="mini-pill">Passport Photo <span class="tabular">200×230 • 50 KB</span></span>
+              <span class="mini-pill">Signature <span class="tabular">140×60 • 30 KB</span></span>
+              <span class="mini-pill">3.5 × 4.5 cm <span class="tabular">413×531 • 100 KB</span></span>
+              <span class="mini-pill">Aadhaar / ID <span class="tabular">600×600 • 200 KB</span></span>
+            </div>
+          </div>
+
+          <div class="home-privacy-line">
+            <span class="home-privacy-left">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="11" width="18" height="11" rx="2" />
+                <path d="M7 11V7a5 5 0 0110 0v4" />
+              </svg>
+              Zero server uploads — processed locally
+            </span>
+            <span class="badge badge-live">JPG • PNG • WebP</span>
+          </div>
+
+          <a href="./resize/index.html" class="btn btn-primary btn-lg">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M6 2v14a2 2 0 002 2h14" />
+              <path d="M18 22V8a2 2 0 00-2-2H2" />
+            </svg>
+            Open Photo Resizer
+          </a>
+        </div>
+
+        <!-- Tab 2: All Tools Grid -->
+        <div id="panel-all-tools" class="card-body" role="tabpanel" aria-labelledby="tab-all-tools" hidden>
+          <div class="tools-grid-compact">
+            <a href="./resize/index.html" class="tool-card tool-card-live">
+              <div class="tool-card-top">
+                <div class="tool-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="3" y="3" width="18" height="18" rx="3" />
+                    <circle cx="8.5" cy="8.5" r="1.5" />
+                    <path d="M21 15l-5-5L5 21" />
+                  </svg>
+                </div>
+                <span class="badge badge-live">Live</span>
+              </div>
+              <h3>Photo &amp; Signature Resizer</h3>
+              <p>Exact pixels, KB/MB limits, background fill, and bulk ZIP export.</p>
+              <span class="tool-cta">Launch tool →</span>
+            </a>
+
+            <article class="tool-card tool-card-disabled" aria-disabled="true">
+              <div class="tool-card-top">
+                <div class="tool-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M17 3l4 4-4 4" />
+                    <path d="M3 11V9a4 4 0 014-4h14" />
+                    <path d="M7 21l-4-4 4-4" />
+                    <path d="M21 13v2a4 4 0 01-4 4H3" />
+                  </svg>
+                </div>
+                <span class="badge badge-soon">Coming soon</span>
+              </div>
+              <h3>Image Converter</h3>
+              <p>Batch convert between JPG, PNG, and WebP locally.</p>
+              <span class="tool-cta">In development</span>
+            </article>
+
+            <article class="tool-card tool-card-disabled" aria-disabled="true">
+              <div class="tool-card-top">
+                <div class="tool-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z" />
+                    <path d="M14 2v6h6" />
+                    <path d="M12 18v-6M9 15l3 3 3-3" />
+                  </svg>
+                </div>
+                <span class="badge badge-soon">Coming soon</span>
+              </div>
+              <h3>PDF Compressor</h3>
+              <p>Shrink PDF scans to pass strict portal size limits.</p>
+              <span class="tool-cta">In development</span>
+            </article>
+
+            <article class="tool-card tool-card-disabled" aria-disabled="true">
+              <div class="tool-card-top">
+                <div class="tool-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="4" y="2" width="16" height="20" rx="2" />
+                    <path d="M8 6h8M8 10h8M8 14h5" />
+                  </svg>
+                </div>
+                <span class="badge badge-soon">Coming soon</span>
+              </div>
+              <h3>Images to PDF</h3>
+              <p>Merge photos and scanned pages into one clean PDF.</p>
+              <span class="tool-cta">In development</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Feature Strip directly under main card -->
+      <div class="feature-strip" aria-label="Key benefits">
+        <div class="feature-items">
+          <span class="feature-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="11" width="18" height="11" rx="2" />
+              <path d="M7 11V7a5 5 0 0110 0v4" />
+            </svg>
+            100% private
+          </span>
+          <span class="feature-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2" />
+              <circle cx="12" cy="7" r="4" />
+            </svg>
+            No sign-up
+          </span>
+          <span class="feature-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
+            </svg>
+            Works offline-fast
+          </span>
+        </div>
+
+        <span class="live-pill">
+          <span class="live-dot" aria-hidden="true"></span>
+          Client-side only
+        </span>
+      </div>
+
+      <!-- Privacy Highlight Section -->
+      <section id="privacy" class="section" aria-labelledby="privacy-heading">
+        <div class="card privacy-card">
+          <div>
+            <h2 id="privacy-heading">Built for sensitive documents.</h2>
+            <p>
+              Passport photos, signatures, and ID scans stay strictly in your browser memory.
+              PixelFit uses HTML5 Canvas directly on your device and frees object URLs immediately when you clear or remove a file.
+            </p>
+          </div>
+          <ul class="privacy-list">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M20 6L9 17l-5-5" />
+              </svg>
+              Zero uploads or remote servers
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M20 6L9 17l-5-5" />
+              </svg>
+              No accounts or tracking cookies
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M20 6L9 17l-5-5" />
+              </svg>
+              Instant local ZIP export for batches
+            </li>
+          </ul>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer container">
+    <div class="footer-inner">
+      <span>Privacy-first: your files never leave your device. © <span id="current-year">2026</span> PixelFit.</span>
+      <a id="donate-link" class="donate-link" href="#" target="_blank" rel="noopener noreferrer" hidden>
+        Support this project
+      </a>
+    </div>
+  </footer>
+
+  <!-- Native "How it works" Modal -->
+  <dialog id="how-dialog" class="pf-dialog" aria-labelledby="how-title">
+    <div class="dialog-head">
+      <h2 id="how-title">How PixelFit works</h2>
+      <button type="button" class="dialog-close" data-close-dialog aria-label="Close modal">×</button>
+    </div>
+    <ol class="dialog-steps">
+      <li>
+        <h3>1. Pick your files locally</h3>
+        <p>Drop JPG, PNG, or WebP images into the resizer. Nothing is ever sent over the internet.</p>
+      </li>
+      <li>
+        <h3>2. Choose a preset or target KB limit</h3>
+        <p>Select Passport Photo, Signature, 3.5 × 4.5 cm, Aadhaar/ID, or enter custom dimensions and max file size.</p>
+      </li>
+      <li>
+        <h3>3. Compare &amp; download</h3>
+        <p>Inspect before and after with the slider, then download single images or export a full batch as a ZIP.</p>
+      </li>
+    </ol>
+    <div class="dialog-actions">
+      <button type="button" class="btn btn-secondary btn-sm" data-close-dialog>Got it</button>
+      <a href="./resize/index.html" class="btn btn-primary btn-sm">Open Resizer</a>
+    </div>
+  </dialog>
+
+  <script src="./config.js" defer></script>
+  <script src="./assets/js/common.js" defer></script>
+  <script defer>
+    window.addEventListener('DOMContentLoaded', function () {
+      if (window.PixelFit) window.PixelFit.initCommon();
+
+      var tabs = [
+        { btn: document.getElementById('tab-resizer'), panel: document.getElementById('panel-resizer') },
+        { btn: document.getElementById('tab-all-tools'), panel: document.getElementById('panel-all-tools') }
+      ];
+
+      function activateTab(index) {
+        tabs.forEach(function (t, i) {
+          var active = i === index;
+          t.btn.setAttribute('aria-selected', String(active));
+          t.panel.hidden = !active;
+        });
+      }
+
+      tabs.forEach(function (t, i) {
+        t.btn.addEventListener('click', function () { activateTab(i); });
+        t.btn.addEventListener('keydown', function (e) {
+          if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+            e.preventDefault();
+            var next = (i + 1) % tabs.length;
+            activateTab(next);
+            tabs[next].btn.focus();
+          }
+        });
+      });
+    });
+  </script>
+</body>
+</html>
