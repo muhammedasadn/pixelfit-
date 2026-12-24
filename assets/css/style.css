@@ -1,47 +1,49 @@
 /* ==========================================================================
    PixelFit — Clean Light Neo-Brutalist Design System
-   Zero dark mode, zero heavy blur layers, instant offline-ready system fonts.
+   Distinct Studio Cobalt + Mint + Coral palette with expressive typography.
    ========================================================================== */
 
 :root {
-  /* Palette */
-  --bg-page: #faf8f0;
-  --bg-dot: #dcd8ce;
+  /* Palette (Crisp Studio Paper + Cobalt + Signal Mint + Coral) */
+  --bg-page: #f2f5f9;
+  --bg-dot: #c8d2e0;
   --surface: #ffffff;
-  --surface-soft: #f7f5ff;
-  --surface-muted: #f3f1ea;
-  --ink: #191720;
-  --ink-secondary: #504d58;
-  --ink-muted: #666370;
+  --surface-soft: #eff4ff;
+  --surface-muted: #e9eef5;
+  --ink: #0e1726;
+  --ink-secondary: #3e4b5e;
+  --ink-muted: #566376;
 
-  --purple: #693be5;
-  --purple-hover: #5428cc;
-  --purple-text: #592fd1;
-  --purple-soft: #ede7fe;
+  --purple: #1d4ed8;       /* Primary accent: Electric Cobalt */
+  --purple-hover: #1e40af;
+  --purple-text: #1a45c2;
+  --purple-soft: #e0ebff;
 
-  --yellow: #ffcf48;
-  --yellow-swoosh: #ffc331;
-  --yellow-soft: #fff5d1;
+  --yellow: #2de3a3;       /* Secondary accent: Signal Mint */
+  --yellow-swoosh: #2de3a3;
+  --yellow-soft: #e3fbf2;
 
-  --green: #17975b;
-  --green-soft: #e6f7ee;
-  --green-text: #0f623b;
+  --coral: #ff6b4a;        /* Warm illustration/highlight accent */
 
-  --red: #c81e45;
-  --red-soft: #fde8ee;
-  --red-text: #9b1433;
+  --green: #0f9f6e;
+  --green-soft: #e0f8ef;
+  --green-text: #085a3e;
 
-  --amber-soft: #fff4d6;
-  --amber-border: #c98a00;
-  --amber-text: #6e4b00;
+  --red: #d92d4f;
+  --red-soft: #fdecef;
+  --red-text: #961a35;
 
-  --input-border: #706d77;
-  --divider: #e3e1da;
-  --switch-off: #e6e5e8;
+  --amber-soft: #fff4e0;
+  --amber-border: #c97300;
+  --amber-text: #753800;
 
-  /* Typography (zero network download, instant paint) */
-  --font-display: "Arial Black", "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
-  --font-sans: "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
+  --input-border: #627084;
+  --divider: #d3dce7;
+  --switch-off: #dce3ec;
+
+  /* Typography (distinct modern pair with instant system fallback) */
+  --font-display: "Bricolage Grotesque", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-sans: "Plus Jakarta Sans", "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
   --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
 
   /* Borders, Radii & Hard Shadows */
@@ -196,9 +198,9 @@ a {
 
 .brand-wordmark {
   font-family: var(--font-display);
-  font-size: 1.7rem;
-  font-weight: 900;
-  letter-spacing: -0.06em;
+  font-size: 1.75rem;
+  font-weight: 800;
+  letter-spacing: -0.045em;
   line-height: 1;
   color: var(--ink);
 }
@@ -234,7 +236,7 @@ a {
 
 .header-link:hover {
   color: var(--purple);
-  background: rgba(105, 59, 229, 0.08);
+  background: rgba(29, 78, 216, 0.08);
 }
 
 @media (max-width: 520px) {
@@ -419,7 +421,7 @@ main {
 }
 
 .btn-yellow:hover:not(:disabled) {
-  background: #ffda6e;
+  background: #4ef0b6;
 }
 
 .btn-yellow:active:not(:disabled) {
@@ -438,7 +440,7 @@ main {
 
 .btn-link:hover:not(:disabled) {
   text-decoration: underline;
-  background: rgba(105, 59, 229, 0.06);
+  background: rgba(29, 78, 216, 0.07);
 }
 
 .btn-danger-ghost {
@@ -544,10 +546,10 @@ main {
 .hero-title {
   margin: 0 0 14px;
   font-family: var(--font-display);
-  font-size: clamp(2.4rem, 6.4vw, 4.1rem);
-  font-weight: 900;
+  font-size: clamp(2.55rem, 6.6vw, 4.25rem);
+  font-weight: 800;
   line-height: 0.98;
-  letter-spacing: -0.06em;
+  letter-spacing: -0.045em;
   color: var(--ink);
 }
 
@@ -731,7 +733,7 @@ main {
   height: 9px;
   border-radius: 50%;
   background: var(--green);
-  box-shadow: 0 0 0 4px rgba(23, 151, 91, 0.22);
+  box-shadow: 0 0 0 4px rgba(15, 159, 110, 0.22);
 }
 
 /* Tool Cards Grid */
@@ -951,7 +953,7 @@ main {
 }
 
 .donate-link:hover {
-  background: #ffda6e;
+  background: #4ef0b6;
 }
 
 /* ==========================================================================
@@ -1076,7 +1078,7 @@ main {
   border-style: solid;
   border-color: var(--purple);
   background: var(--yellow-soft);
-  box-shadow: 0 0 0 4px rgba(105, 59, 229, 0.16);
+  box-shadow: 0 0 0 4px rgba(29, 78, 216, 0.16);
 }
 
 .dropzone-icon {
@@ -1484,12 +1486,12 @@ main {
   border-radius: 14px;
   overflow: hidden;
   border: 2px solid var(--ink);
-  background-color: #f3f1ea;
+  background-color: #eef2f7;
   background-image:
-    linear-gradient(45deg, #e0ddd3 25%, transparent 25%),
-    linear-gradient(-45deg, #e0ddd3 25%, transparent 25%),
-    linear-gradient(45deg, transparent 75%, #e0ddd3 75%),
-    linear-gradient(-45deg, transparent 75%, #e0ddd3 75%);
+    linear-gradient(45deg, #d7e0eb 25%, transparent 25%),
+    linear-gradient(-45deg, #d7e0eb 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, #d7e0eb 75%),
+    linear-gradient(-45deg, transparent 75%, #d7e0eb 75%);
   background-size: 18px 18px;
   background-position: 0 0, 0 9px, 9px -9px, -9px 0;
   user-select: none;
@@ -1697,7 +1699,7 @@ main {
   border: 1.8px solid var(--ink);
   border-radius: 9px;
   overflow: hidden;
-  background-color: #f3f1ea;
+  background-color: #eef2f7;
   cursor: pointer;
 }
 
@@ -1850,7 +1852,7 @@ main {
 }
 
 .toast-close:hover {
-  background: rgba(25, 23, 32, 0.08);
+  background: rgba(14, 23, 38, 0.08);
 }
 
 /* ==========================================================================
@@ -1868,7 +1870,7 @@ dialog.pf-dialog {
 }
 
 dialog.pf-dialog::backdrop {
-  background: rgba(21, 17, 42, 0.46);
+  background: rgba(14, 23, 38, 0.48);
 }
 
 .dialog-head {

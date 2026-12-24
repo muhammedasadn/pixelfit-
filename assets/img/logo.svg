@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 44" width="44" height="44" fill="none" role="img" aria-label="PixelFit logo">
-  <!-- Playful tilted neo-brutalist badge -->
-  <rect x="3" y="3" width="38" height="38" rx="11" fill="#693be5" stroke="#191720" stroke-width="2.6" />
+  <!-- Distinct PixelFit tilted cobalt badge -->
+  <rect x="3" y="3" width="38" height="38" rx="11" fill="#1d4ed8" stroke="#0e1726" stroke-width="2.6" />
   <!-- Crop frame corners -->
   <path d="M12.5 18V14.5C12.5 13.4 13.4 12.5 14.5 12.5H18" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" />
   <path d="M26 12.5H29.5C30.6 12.5 31.5 13.4 31.5 14.5V18" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" />
   <path d="M31.5 26V29.5C31.5 30.6 30.6 31.5 29.5 31.5H26" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" />
   <path d="M18 31.5H14.5C13.4 31.5 12.5 30.6 12.5 29.5V26" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" />
-  <!-- Pixel squares inside -->
-  <rect x="17" y="17" width="4.8" height="4.8" rx="1.2" fill="#ffcf48" />
-  <rect x="22.8" y="22.8" width="4.8" height="4.8" rx="1.2" fill="#ffffff" />
-  <rect x="22.8" y="17" width="4.8" height="4.8" rx="1.2" fill="#ffffff" fill-opacity="0.55" />
+  <!-- Pixel squares inside (mint + coral + soft white) -->
+  <rect x="17" y="17" width="4.8" height="4.8" rx="1.2" fill="#2de3a3" />
+  <rect x="22.8" y="22.8" width="4.8" height="4.8" rx="1.2" fill="#ff6b4a" />
+  <rect x="22.8" y="17" width="4.8" height="4.8" rx="1.2" fill="#ffffff" fill-opacity="0.72" />
 </svg>
