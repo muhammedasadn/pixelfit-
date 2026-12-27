@@ -1,11 +1,12 @@
 /* ==========================================================================
-   PixelFit — Shared Lightweight UI Helpers (works on both http:// and file://)
-   Toast notifications, native <dialog> modals, analytics & donate hooks.
+   PixelFit — Shared UI Helpers (works on http:// and file://)
+   Default dark glass theme on first visit; remembers light/dark preference.
    ========================================================================== */
 
 (function () {
   'use strict';
 
+  const THEME_STORAGE_KEY = 'pixelfit-theme';
   const CONFIG = window.PIXELFIT_CONFIG || {
     PRO_ENABLED: false,
     FREE_BATCH_LIMIT: 5,
@@ -13,6 +14,43 @@
     DONATE_URL: '',
     SITE_NAME: 'PixelFit'
   };
+
+  function getPreferredTheme() {
+    try {
+      const saved = localStorage.getItem(THEME_STORAGE_KEY);
+      if (saved === 'light' || saved === 'dark') return saved;
+    } catch {
+      // Ignore storage access errors
+    }
+    return 'dark';
+  }
+
+  function applyTheme(theme) {
+    const next = theme === 'light' ? 'light' : 'dark';
+    document.documentElement.dataset.theme = next;
+    const toggleBtn = document.getElementById('theme-toggle');
+    if (toggleBtn) {
+      const label = next === 'dark' ? 'Switch to light theme' : 'Switch to dark theme';
+      toggleBtn.setAttribute('aria-label', label);
+      toggleBtn.setAttribute('title', label);
+      toggleBtn.setAttribute('aria-pressed', String(next === 'light'));
+    }
+    try {
+      localStorage.setItem(THEME_STORAGE_KEY, next);
+    } catch {
+      // Ignore storage access errors
+    }
+  }
+
+  function initThemeToggle() {
+    applyTheme(getPreferredTheme());
+    const toggleBtn = document.getElementById('theme-toggle');
+    if (!toggleBtn) return;
+    toggleBtn.addEventListener('click', () => {
+      const current = document.documentElement.dataset.theme === 'light' ? 'light' : 'dark';
+      applyTheme(current === 'dark' ? 'light' : 'dark');
+    });
+  }
 
   function formatBytes(bytes) {
     if (!Number.isFinite(bytes) || bytes < 0) return '—';
@@ -123,7 +161,6 @@
     return dismiss;
   }
 
-  /* "How it works" Native <dialog> Modal */
   function initHowItWorks() {
     const dialog = document.getElementById('how-dialog');
     const triggers = document.querySelectorAll('[data-open-how]');
@@ -147,7 +184,6 @@
     });
   }
 
-  /* Pro Modal Hook (triggered only when CONFIG.PRO_ENABLED is true) */
   let proDialog = null;
 
   function ensureProDialog() {
@@ -230,6 +266,7 @@
   }
 
   function initCommon() {
+    initThemeToggle();
     initAnalytics();
     initDonateLink();
     initHowItWorks();

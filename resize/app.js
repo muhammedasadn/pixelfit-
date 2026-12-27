@@ -33,11 +33,11 @@
      fit    : default fit mode ('cover' | 'contain' | 'stretch' | null)
    -------------------------------------------------------------------------- */
 const PRESETS = [
-  { id: 'passport',  label: 'Passport Photo',     width: 200,  height: 230,  maxKB: 50,  fit: 'cover' },
-  { id: 'signature', label: 'Signature',          width: 140,  height: 60,   maxKB: 30,  fit: 'contain' },
-  { id: 'photo-35',  label: 'Photo 3.5 × 4.5 cm', width: 413,  height: 531,  maxKB: 100, fit: 'cover' },
-  { id: 'aadhaar',   label: 'Aadhaar/ID Upload',  width: 600,  height: 600,  maxKB: 200, fit: 'contain' },
-  { id: 'custom',    label: 'Custom',             width: null, height: null, maxKB: null, fit: null }
+  { id: 'passport',  label: 'Passport Photo',  width: 200,  height: 230,  maxKB: 50,  fit: 'cover' },
+  { id: 'signature', label: 'Signature',       width: 140,  height: 60,   maxKB: 30,  fit: 'contain' },
+  { id: 'photo-35',  label: '3.5x4.5cm Photo', width: 413,  height: 531,  maxKB: 100, fit: 'cover' },
+  { id: 'aadhaar',   label: 'Aadhaar/ID',      width: 600,  height: 600,  maxKB: 200, fit: 'contain' },
+  { id: 'custom',    label: 'Custom',          width: null, height: null, maxKB: null, fit: null }
 ];
 
 const SUPPORTED_TYPES = new Set(['image/jpeg', 'image/png', 'image/webp']);
@@ -709,7 +709,7 @@ function renderResults() {
   els.resultsCount.textContent = `${count} ${count === 1 ? 'file' : 'files'}`;
   els.resultsEmpty.hidden = count > 0;
   els.clearAllBtn.hidden = count === 0;
-  els.downloadZipBtn.hidden = count <= 1;
+  els.downloadZipBtn.hidden = count < 2;
 
   const frag = document.createDocumentFragment();
   for (const item of state.items) {
